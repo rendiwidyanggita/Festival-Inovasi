@@ -1,0 +1,12 @@
+{
+    "context_servers": {
+        "laravel-boost": {
+            "command": "wsl.exe",
+            "args": [
+                "/usr/bin/php8.5",
+                "/home/rendiwidyanggita/Projects/Festival-Inovasi/artisan",
+                "boost:mcp"
+            ]
+        }
+    }
+}
